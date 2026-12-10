@@ -92,6 +92,7 @@ Four pillars deliver the journey:
 ## Tools & Scanners
 
 - [cbom-cyclonedx-examples](https://github.com/qtonicquantum/cbom-cyclonedx-examples) — Reference CycloneDX 1.7 Cryptographic Bills of Materials for common stacks; by Qtonic Quantum.
+- [CipherMap](https://www.ciphermap.io/pqc-code-scanner) — Offline post-quantum cryptography code, bytecode, and keystore scanner emitting CycloneDX 1.7 and 1.6 CBOMs with Round-3 Kyber/Dilithium drift detection.
 - [CycloneDX CLI](https://github.com/CycloneDX/cyclonedx-cli) — Command-line tool for working with CycloneDX SBOM and CBOM documents.
 - [nmap](https://nmap.org/) — Network scanner used for TLS posture checks; supports PQ-aware NSE scripts via the community.
 - [pqc-readiness-cli](https://github.com/qtonicquantum/pqc-readiness-cli) — Local cryptographic asset inventory CLI emitting CycloneDX 1.7 CBOM; by Qtonic Quantum.
