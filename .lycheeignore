@@ -1,0 +1,3 @@
+# publications.tno.nl resets connections from GitHub-hosted runners.
+# The PDF is still published; keep the README link and skip this URL in CI.
+https://publications.tno.nl/publication/34643386/fXcPVHsX/TNO-2024-pqc-en.pdf
