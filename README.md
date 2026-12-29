@@ -169,7 +169,7 @@ Match the policy to the system and jurisdiction. Check U.S. National Security Sy
 
 ### Europe and the United Kingdom
 
-- [ANSSI position paper](https://messervices.cyber.gouv.fr/guides/en-follow-position-paper-post-quantum-cryptography) — France's October 2023 paper explains hybrid migration choices and provides context for the [December 2026 advisory](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/).
+- [ANSSI position paper](https://messervices.cyber.gouv.fr/guides/en-follow-position-paper-post-quantum-cryptography) — ANSSI's 2023 follow-up paper explains hybrid migration choices and provides context for the [December 2026 advisory](https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/).
 - [BSI migration guidance](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Quantentechnologien-und-Post-Quanten-Kryptografie/quantentechnologien-und-post-quanten-kryptografie_node.html) — Germany's federal cybersecurity agency collects guidance on quantum technologies and the transition to quantum-safe cryptography.
 - [BSI TR-02102](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr02102/tr02102_node.html) — Start with TR-02102-1 for mechanisms and key lengths, then consult the part for the protocol you operate.
 - [Dutch PQC Migration Handbook](https://ir.cwi.nl/pub/34604/34604D.pdf) — AIVD, CWI and TNO's December 2024 handbook guides teams through inventory, risk assessment and migration planning.
