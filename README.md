@@ -58,7 +58,7 @@ Ask the supplier to show **one transaction on the release you intend to buy**. H
 | “We support post-quantum signing.” | A signed artifact and results on your oldest supported verifier for both valid and altered copies. | Only the signer was tested. |
 | “We can replace an algorithm quickly.” | A dated drill with before-and-after inventory, elapsed time and an independent check for remaining uses. | The only evidence is an estimate. |
 
-**Accept the claim for the tested scope** when your result matches the agreed criteria and the exceptions are documented. Otherwise, name an owner and set a retest date. For a broader procurement review, use the [ASD, CISA and NSA supplier questionnaire](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors).
+**Accept the claim for the tested scope** when your result matches the agreed criteria and the exceptions are documented. Otherwise, name an owner and set a retest date. For a broader procurement review, use the [ASD, CISA and NSA supplier questionnaire (joint PDF)](https://media.defense.gov/2026/Nov/04/2004022835/-1/-1/0/POST_QUANTUM_QUESTIONS_TO_ASK_YOUR_VENDORS.PDF).
 
 **Example decision.** Your team reproduces the supplier's hybrid TLS result at the public gateway. Accept it for that hop. Keep the proxy-to-origin connection marked **unverified** until your team checks its handshake.
 
@@ -79,7 +79,7 @@ Ask the supplier to show **one transaction on the release you intend to buy**. H
 | Dec 11 · [Cloudflare certificate update](https://blog.cloudflare.com/pq-your-domain) | Provider plan | Cloudflare described different actions for managed and customer-uploaded certificates. Check who controls the certificate on each side of your proxy. |
 | Dec 3 · [NIST statement](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) | Agency assessment | NIST reaffirmed confidence in its PQC standards and urged faster migration for critical and high-risk systems. |
 | Dec 2 · [NSA advisory for national security systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | U.S. national security guidance | Identify firmware verifiers and hardware roots of trust before buying devices that may be difficult to update. |
-| Nov 4 · [Joint vendor guidance](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4641375/nsa-joins-asds-acsc-and-cisa-to-provide-practical-questions-to-evaluate-third-p/) | Procurement guidance | Ask for dependencies, release-specific support and test evidence at renewal using the [supplier questionnaire](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors). |
+| Nov 4 · [Joint vendor guidance](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4641375/nsa-joins-asds-acsc-and-cisa-to-provide-practical-questions-to-evaluate-third-p/) | Procurement guidance | Ask for dependencies, release-specific support and test evidence at renewal using the [supplier questionnaire (joint PDF)](https://media.defense.gov/2026/Nov/04/2004022835/-1/-1/0/POST_QUANTUM_QUESTIONS_TO_ASK_YOUR_VENDORS.PDF). |
 | Oct 27 · [NIST release notice](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547) | Final transition report | Use [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) to map existing key-establishment and signature standards to their replacements. |
 | Aug · [RFC 10024](https://datatracker.ietf.org/doc/rfc10024/) | Published IETF Proposed Standard | The RFC defines three groups combining elliptic-curve Diffie–Hellman with ML-KEM. Check the selected group separately from certificate authentication. |
 
@@ -157,7 +157,7 @@ Match the policy to the system and jurisdiction. Check U.S. National Security Sy
 
 ### United States
 
-- [CISA quantum resources †](https://www.cisa.gov/topics/risk-management/quantum) — Agency landing page for quantum readiness, with a [joint vendor questionnaire](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors) available from Australia's Cyber Security Centre.
+- [CISA quantum resources †](https://www.cisa.gov/topics/risk-management/quantum) — Agency landing page for quantum readiness, with a [joint vendor questionnaire (PDF)](https://media.defense.gov/2026/Nov/04/2004022835/-1/-1/0/POST_QUANTUM_QUESTIONS_TO_ASK_YOUR_VENDORS.PDF) authored by Australia's Cyber Security Centre in partnership with CISA and NSA.
 - [Executive Order 14412](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/) — Section 4 of the June 22, 2026 order sets separate targets for covered federal high-value assets and high-impact systems, with key establishment by December 31, 2030 and signatures by December 31, 2031.
 - [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) — The final October 2026 report identifies affected standards and sets out NIST's transition approach.
 - [NIST PQC project](https://csrc.nist.gov/projects/post-quantum-cryptography) — Track published standards, ongoing work and changes to the transition timeline here.
