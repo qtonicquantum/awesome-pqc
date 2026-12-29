@@ -157,7 +157,7 @@ Match the policy to the system and jurisdiction. Check U.S. National Security Sy
 
 ### United States
 
-- [CISA quantum resources †](https://www.cisa.gov/quantum) — Agency landing page for quantum readiness, with a [joint vendor questionnaire](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors) available from Australia's Cyber Security Centre.
+- [CISA quantum resources †](https://www.cisa.gov/topics/risk-management/quantum) — Agency landing page for quantum readiness, with a [joint vendor questionnaire](https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors) available from Australia's Cyber Security Centre.
 - [Executive Order 14412](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/) — Section 4 of the June 22, 2026 order sets separate targets for covered federal high-value assets and high-impact systems, with key establishment by December 31, 2030 and signatures by December 31, 2031.
 - [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) — The final October 2026 report identifies affected standards and sets out NIST's transition approach.
 - [NIST PQC project](https://csrc.nist.gov/projects/post-quantum-cryptography) — Track published standards, ongoing work and changes to the transition timeline here.
