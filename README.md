@@ -250,7 +250,7 @@ Use submission names to find design papers and standardized names to specify imp
 
 A **known-answer test (KAT)** compares a result against an expected value for fixed inputs. [NIST's archive](https://csrc.nist.gov/Projects/post-quantum-cryptography/pqc-archive) identifies older ML-KEM and ML-DSA intermediate values as draft material and points to the final vectors.
 
-| Operation | NIST sample directory | Check |
+| Operation | NIST vector directory | Check |
 | --- | --- | --- |
 | ML-KEM | [Encapsulation and decapsulation](https://github.com/usnistgov/ACVP-Server/tree/master/gen-val/json-files/ML-KEM-encapDecap-FIPS203) | Match the parameter set and operation before comparing outputs. |
 | ML-DSA | [Signature verification](https://github.com/usnistgov/ACVP-Server/tree/master/gen-val/json-files/ML-DSA-sigVer-FIPS204) | Confirm the expected verdict for valid and invalid cases. |
@@ -259,7 +259,7 @@ A **known-answer test (KAT)** compares a result against an expected value for fi
 Pair `prompt.json` with `expectedResults.json` from the same directory and commit. Record the test group and case IDs with the implementation version. Follow up with an interoperability test against a second implementation. Passing vectors alone establishes neither algorithm nor module validation.
 
 - [liboqs tests](https://github.com/open-quantum-safe/liboqs/tree/main/tests) — The source tree includes KEM and signature KAT programs and a test harness.
-- [NIST ACVP Server](https://github.com/usnistgov/ACVP-Server) — The validation server repository includes [sample JSON files](https://github.com/usnistgov/ACVP-Server/tree/master/gen-val/json-files) organized by algorithm, operation and revision.
+- [NIST ACVP Server](https://github.com/usnistgov/ACVP-Server) — The validation server repository includes [JSON test files](https://github.com/usnistgov/ACVP-Server/tree/master/gen-val/json-files) organized by algorithm, operation and revision.
 - [NIST Cryptographic Algorithm Validation Program](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program) — Check the validation record for the algorithm implementation and operating environment.
 - [NIST module search](https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search) — Check module certificates and their status separately from local vector results.
 - [NIST PQC standardization archive](https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization) — Use the historical submission rounds to identify the provenance of older test material.
