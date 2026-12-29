@@ -132,7 +132,7 @@ Before writing tests, review the errata on the FIPS 203 and 204 publication page
 - [RFC 9180 — HPKE](https://www.rfc-editor.org/rfc/rfc9180) — In this Informational RFC, “hybrid” refers to public-key and symmetric encryption, so check the chosen KEM for PQC support.
 - [RFC 9794 — Hybrid terminology](https://datatracker.ietf.org/doc/rfc9794/) — Informational vocabulary for combinations of post-quantum and traditional algorithms.
 - [RFC 9846 — TLS 1.3](https://datatracker.ietf.org/doc/rfc9846/) — The July 2026 Proposed Standard supersedes [RFC 8446](https://datatracker.ietf.org/doc/rfc8446/) and specifies the handshake fields used in the example above.
-- [RFC 9881 — ML-DSA in X.509](https://datatracker.ietf.org/doc/rfc9881/) — October 2025 Proposed Standard for encoding ML-DSA keys and signatures in certificates and revocation lists.
+- [RFC 9881 — ML-DSA in X.509](https://datatracker.ietf.org/doc/rfc9881/) — October 2025 Proposed Standard for encoding ML-DSA keys and signatures in certificates and revocation lists. Review [verified erratum 8699](https://errata.rfc-editor.org/eid8699), which corrects the ML-DSA-87 public-key size in Appendix A's ASN.1 module, and [erratum 8700](https://errata.rfc-editor.org/eid8700), which corrects a NIST identifier label.
 - [RFC 9964 — ML-DSA in JOSE and COSE](https://datatracker.ietf.org/doc/rfc9964/) — May 2026 Proposed Standard for JSON and CBOR signatures, published from [draft-ietf-cose-dilithium](https://datatracker.ietf.org/doc/draft-ietf-cose-dilithium/).
 - [RFC 10024 — Hybrid TLS 1.3](https://datatracker.ietf.org/doc/rfc10024/) — August 2026 Proposed Standard defining `X25519MLKEM768`, `SecP256r1MLKEM768` and `SecP384r1MLKEM1024`.
 
