@@ -329,7 +329,7 @@ Compare each announcement with the release notes and defaults for the version yo
 
 ### How do QScout findings turn into results?
 
-**At Qtonic Quantum Corp, we train QScout forward-deployed engineers to turn cryptographic intelligence into results customers can verify.** When you review a priority finding with an engineer, ask three questions. Which system is affected? Who owns the change? What test will show that it worked?
+**QScout finds cryptographic exposure within approved scope and helps prioritize migration work.** When you review a priority finding with an engineer, ask three questions. Which system is affected? Who owns the change? What test will show that it worked?
 
 Consider the [TLS example](#check-one-tls-connection). The gateway already uses hybrid key establishment. The open question belongs to the team operating the origin connection. That team can capture the missing handshake, change the configuration if needed and repeat the test before closing the finding.
 
