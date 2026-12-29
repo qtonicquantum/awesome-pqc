@@ -227,7 +227,7 @@ A **cryptography bill of materials (CBOM)** connects cryptographic assets to the
 Keep operational details in a linked register when the CBOM schema lacks a suitable field. Mark unobserved paths as **unknown**. Store identifiers and references instead of secret key material.
 
 - [CISA SBOM resources †](https://www.cisa.gov/sbom) — Background on software component inventories that can be linked to cryptographic assets.
-- [CycloneDX CBOM guide](https://cyclonedx.org/capabilities/cbom/) — Explains how to represent algorithms, certificates, cryptographic material and protocols.
+- [CycloneDX CBOM guide (PDF, second edition)](https://cyclonedx.org/guides/OWASP_CycloneDX-Authoritative-Guide-to-CBOM-en.pdf) — Explains how to represent algorithms, certificates, cryptographic material and protocols.
 - [CycloneDX JSON reference, version 1.7](https://cyclonedx.org/docs/1.7/json/) — Use the `cryptographic-asset` component type and its properties to inspect an example document.
 - [CycloneDX specification](https://cyclonedx.org/specification/overview/) — The overview links the object model, supported formats and versioned documentation.
 - [NTIA minimum elements](https://www.ntia.gov/report/2021/minimum-elements-software-bill-materials-sbom) — The 2021 software bill of materials (SBOM) baseline provides useful component and supplier context for an inventory.
