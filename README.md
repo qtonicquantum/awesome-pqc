@@ -140,7 +140,7 @@ Before writing tests, review the errata on the FIPS 203 and 204 publication page
 
 An IETF RFC at **Proposed Standard** is a published standards-track specification. An **Internet-Draft** can still change, so record its revision when testing interoperability.
 
-- [IETF Merkle Tree Certificates](https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/) — [Revision 09](https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/09/) of this working-group draft (December 2, 2026) proposes integrating certificate logging to reduce overhead from large signatures.
+- [IETF Merkle Tree Certificates](https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/) — [Revision 09](https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/09/) of this working-group draft (December 2, 2026) proposes integrating certificate logging to reduce logging overhead from short-lived certificates and large post-quantum signatures.
 - [IETF ML-KEM for TLS 1.3](https://datatracker.ietf.org/doc/draft-ietf-tls-mlkem/) — [Revision 11](https://datatracker.ietf.org/doc/draft-ietf-tls-mlkem/11/) of this standalone ML-KEM draft (September 2026) was in the RFC Editor queue with intended Informational status at review time.
 
 ### Selection history and research programs
