@@ -1,6 +1,6 @@
 <p align="center"><img src=".github/assets/qq-icon.png" alt="Qtonic Quantum Corp" width="120"></p>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC--BY--4.0-blue.svg)](LICENSE) [![Link Check](https://github.com/qtonicquantum/awesome-pqc/actions/workflows/lint.yml/badge.svg)](https://github.com/qtonicquantum/awesome-pqc/actions/workflows/lint.yml)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC--BY--4.0-blue.svg)](LICENSE) [Link-check runs](https://github.com/qtonicquantum/awesome-pqc/actions/workflows/lint.yml)
 
 # Post-Quantum Cryptography Resources
 
