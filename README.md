@@ -147,7 +147,7 @@ An IETF RFC at **Proposed Standard** is a published standards-track specificatio
 
 - [IETF PQUIP](https://datatracker.ietf.org/wg/pquip/about/) — The concluded working group's archive provides background on using PQC in Internet protocols.
 - [NIST additional digital signatures](https://csrc.nist.gov/news/2026/nist-advances-9-candidates-to-the-3rd-round-of-pqc) — Nine candidates advanced to round three on May 14, 2026 for further evaluation.
-- [NIST IR 8413](https://csrc.nist.gov/pubs/ir/8413/upd1/final) — The 2022 third-round report records the original selections and their rationale.
+- [NIST IR 8413 Update 1](https://csrc.nist.gov/pubs/ir/8413/upd1/final) — The 2022 third-round report records the original selections and their rationale.
 - [NIST IR 8545](https://csrc.nist.gov/pubs/ir/8545/final) — The March 2025 fourth-round report explains the selection of HQC as an additional KEM.
 - [NIST PQC project](https://csrc.nist.gov/projects/post-quantum-cryptography) — NIST lists Falcon signatures and HQC key encapsulation as selected for standardization, with work ongoing.
 
@@ -243,7 +243,7 @@ Use submission names to find design papers and standardized names to specify imp
 - [FrodoKEM](https://frodokem.org/) — The project describes its inclusion in [ISO/IEC 18033-2 Amendment 2](https://www.iso.org/standard/86890.html), published in June 2026.
 - [IACR Cryptology ePrint Archive †](https://eprint.iacr.org/) — Search for preprints and check the revision and publication history before relying on a result.
 - [Mosca's migration argument †](https://eprint.iacr.org/2015/1075) — The 2015 paper frames urgency in terms of information lifetime and the time required to migrate.
-- [NIST IR 8413](https://csrc.nist.gov/pubs/ir/8413/upd1/final) — Read the third-round evaluation to understand the selection criteria and tradeoffs among submissions.
+- [NIST IR 8413 Update 1](https://csrc.nist.gov/pubs/ir/8413/upd1/final) — Read the third-round evaluation to understand the selection criteria and tradeoffs among submissions.
 - [SPHINCS+](https://sphincs.org/) — The stateless hash-based signature submission that led to SLH-DSA.
 
 ## Test Vectors & KATs
@@ -373,7 +373,7 @@ A **prediction** uses inventory and change history. A **demonstrated result** co
 
 The [assessment methodology](https://qtonicquantum.com/methodology) separates observed facts, inferences and recommended actions. Use the [QScout evidence fields](https://qtonicquantum.com/qscout/methodology) to trace a finding from the affected asset to the proposed next step.
 
-The [Time to Swap™ announcement](https://qtonicquantum.com/press/time-to-swap-launch) describes the company's metric. [NIST CSWP 39](https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final) provides general guidance on crypto agility. Compare drills only if their scope and verification rules match.
+The [Time to Swap™ announcement](https://qtonicquantum.com/press/time-to-swap-launch) describes the company's metric. [NIST CSWP 39 Update 1](https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final) provides general guidance on crypto agility. Compare drills only if their scope and verification rules match.
 
 [Qtonic Quantum Lab](https://qtonicquantum.com/lab) publishes a registry of vendor evidence. The October 5, 2026 snapshot withholds rankings. Check the [methodology and conflict disclosure](https://qtonicquantum.com/lab/methodology) before using a registry entry in a purchasing decision.
 
