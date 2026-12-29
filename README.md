@@ -162,7 +162,7 @@ Match the policy to the system and jurisdiction. Check U.S. National Security Sy
 - [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) — The final October 2026 report identifies affected standards and sets out NIST's transition approach.
 - [NIST PQC project](https://csrc.nist.gov/projects/post-quantum-cryptography) — Track published standards, ongoing work and changes to the transition timeline here.
 - [NSA CNSA 2.0 announcement](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3148990/) — The September 2022 announcement explains the scope of the Commercial National Security Algorithm Suite for NSS.
-- [NSA CNSA 2.0 Strategy](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF) — National Security Agency commercial national security algorithm strategy.
+- [NSA CNSA 2.0 advisory](https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF) — The September 2022 v1.0 advisory notifies NSS owners, operators and vendors of future quantum-resistant algorithm requirements.
 - [NSA CNSA 2.0 FAQ](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF) — Version 2.2 (October 2026) lists the algorithms and parameter sets for NSS.
 - [OMB M-23-02](https://www.whitehouse.gov/wp-content/uploads/2022/11/M-23-02-M-Memo-on-Migrating-to-Post-Quantum-Cryptography.pdf) — The November 18, 2022 memorandum documents the earlier federal inventory and reporting instructions.
 - [OMB M-26-15](https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf) — The June 24, 2026 memorandum directs agencies to prioritize critical IT and submit migration plans, and explicitly excludes NSS.
