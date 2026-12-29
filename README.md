@@ -197,7 +197,7 @@ Check the exact version, provider and protocol integration in your build. A libr
 - [liboqs](https://github.com/open-quantum-safe/liboqs) — Open Quantum Safe's C library supports prototyping and comparing post-quantum algorithms.
 - [ml-kem](https://github.com/itzmeanjan/ml-kem) — A header-only C++20 implementation of ML-KEM with compile-time evaluation support.
 - [oqs-provider](https://github.com/open-quantum-safe/oqs-provider) — An OpenSSL 3 provider for experimenting with liboqs algorithms alongside the capabilities of a specific OpenSSL build.
-- [PQClean](https://github.com/PQClean/PQClean) — Portable C implementations preserved for reference after the project was archived on August 4, 2026.
+- [PQClean](https://github.com/PQClean/PQClean) — Portable C implementations preserved for reference after the project was archived on August 4, 2026. Its retirement notice points to [PQ Code Package](https://github.com/pq-code-package) for maintained standardized implementations; assess each project and release independently.
 - [SPHINCS+ reference code](https://github.com/sphincs/sphincsplus) — Code accompanying the original submission, useful for studying its design alongside FIPS 205.
 
 ## Tools & Scanners
