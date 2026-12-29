@@ -66,7 +66,7 @@ Four pillars deliver the journey:
 ## Government & Policy
 
 - [BSI Migration to Post-Quantum Cryptography](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Quantentechnologien-und-Post-Quanten-Kryptografie/quantentechnologien-und-post-quanten-kryptografie_node.html) — German federal guidance for migration planning.
-- [CISA Post-Quantum Cryptography Initiative](https://www.cisa.gov/quantum) — US Cybersecurity and Infrastructure Security Agency PQC roadmap and resources.
+- [CISA Post-Quantum Cryptography Initiative](https://www.cisa.gov/topics/risk-management/quantum) — US Cybersecurity and Infrastructure Security Agency PQC roadmap and resources.
 - [EU NIS2 Directive](https://eur-lex.europa.eu/eli/dir/2022/2555/oj) — EU directive containing cryptographic-resilience provisions relevant to PQC.
 - [NCSC-NL PQC Migration Handbook](https://publications.tno.nl/publication/34643386/fXcPVHsX/TNO-2024-pqc-en.pdf) — Dutch national handbook for post-quantum migration.
 - [NIST PQC Project Page](https://csrc.nist.gov/projects/post-quantum-cryptography) — Authoritative source for FIPS 203/204/205 and ongoing work.
