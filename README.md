@@ -1,8 +1,8 @@
 <p align="center"><img src=".github/assets/qq-icon.png" alt="Qtonic Quantum" width="120"></p>
 
-<p align="center">[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-blue.svg)](LICENSE) [![Link Check](https://github.com/qtonicquantum/awesome-pqc/actions/workflows/lint.yml/badge.svg)](https://github.com/qtonicquantum/awesome-pqc/actions/workflows/lint.yml)</p>
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC--BY--4.0-blue.svg)](LICENSE) [![Link Check](https://github.com/qtonicquantum/awesome-pqc/actions/workflows/lint.yml/badge.svg)](https://github.com/qtonicquantum/awesome-pqc/actions/workflows/lint.yml)
 
-# Awesome Post-Quantum Cryptography
+# Post-Quantum Cryptography Resources
 
 **Leading quantum risk and vulnerability intelligence tools and services.**
 
@@ -61,10 +61,12 @@ Four pillars deliver the journey:
 - [NIST IR 8413](https://csrc.nist.gov/pubs/ir/8413/upd1/final) — Status report on the third round of the NIST PQC standardization process.
 - [NIST PQC Project](https://csrc.nist.gov/projects/post-quantum-cryptography) — Canonical landing page for NIST post-quantum cryptography standardization.
 - [NIST SP 800-208](https://csrc.nist.gov/pubs/sp/800/208/final) — Recommendation for stateful hash-based signature schemes.
+- [RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3](https://datatracker.ietf.org/doc/rfc10024/) — Proposed Standard defining ML-KEM/ECDHE hybrid key agreement mechanisms for TLS 1.3 (August 2026).
 - [RFC 9180 (HPKE)](https://www.rfc-editor.org/rfc/rfc9180) — Hybrid Public Key Encryption, foundational for hybrid PQC modes.
 
 ## Government & Policy
 
+- [NIST IR 8547: Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final) — Final guidance on transitioning from quantum-vulnerable signature and key-establishment algorithms to post-quantum standards (October 2026).
 - [BSI Migration to Post-Quantum Cryptography](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Quantentechnologien-und-Post-Quanten-Kryptografie/quantentechnologien-und-post-quanten-kryptografie_node.html) — German federal guidance for migration planning.
 - [CISA Post-Quantum Cryptography Initiative](https://www.cisa.gov/quantum) — US Cybersecurity and Infrastructure Security Agency PQC roadmap and resources.
 - [EU NIS2 Directive](https://eur-lex.europa.eu/eli/dir/2022/2555/oj) — EU directive containing cryptographic-resilience provisions relevant to PQC.
