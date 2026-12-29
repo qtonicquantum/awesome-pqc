@@ -273,7 +273,7 @@ Pair `prompt.json` with `expectedResults.json` from the same directory and commi
 
 - [AWS post-quantum cryptography](https://aws.amazon.com/security/post-quantum-cryptography/) — Match the service and client library in your inventory to the provider's published migration guidance.
 - [Cloudflare post-quantum articles](https://blog.cloudflare.com/tag/post-quantum/) — Deployment reports cover client compatibility, certificate changes and origin connections.
-- [Google Security Blog](https://security.googleblog.com/search/label/post-quantum) — Use the post-quantum label to look for dated engineering reports on Google's deployments.
+- [Google on Android PQC](https://blog.google/security/security-for-the-quantum-era-implementing-post-quantum-cryptography-in-android/) — Google's March 2026 article describes planned Android 17 PQC changes to verified boot and remote attestation.
 - [IBM Quantum Safe](https://www.ibm.com/quantum/quantum-safe) — A vendor perspective on discovery, migration planning and modernization.
 - [NIST crypto agility guidance](https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final) — CSWP 39, updated June 29, 2026, covers how to plan for changes to algorithms and their implementations.
 - [NIST NCCoE migration project](https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc) — Ongoing work covers discovery, prioritization, interoperability and benchmarking, with draft publications labeled by stage.
