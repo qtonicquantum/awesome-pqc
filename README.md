@@ -331,7 +331,7 @@ Compare each announcement with the release notes and defaults for the version yo
 
 **QScout finds cryptographic exposure within approved scope and helps prioritize migration work.** When you review a priority finding with an engineer, ask three questions. Which system is affected? Who owns the change? What test will show that it worked?
 
-Consider the [TLS example](#check-one-tls-connection). The gateway already uses hybrid key establishment. The open question belongs to the team operating the origin connection. That team can capture the missing handshake, change the configuration if needed and repeat the test before closing the finding.
+Consider the [TLS example](#check-one-tls-connection). In that illustration, the gateway uses hybrid key establishment. The open question belongs to the team operating the origin connection. That team can capture the missing handshake, change the configuration if needed and repeat the test before closing the finding.
 
 **Qtonic Quantum Corp is [never a paid reseller](https://qtonicquantum.com/film).** [Partners can introduce or co-deliver engagements](https://qtonicquantum.com/partners). [We accept no vendor payments for product promotion](https://qtonicquantum.com/services). Apply the [same supplier checklist](#how-do-i-evaluate-a-pqc-supplier) to the services below.
 
