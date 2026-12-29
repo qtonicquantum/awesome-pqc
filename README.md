@@ -121,7 +121,7 @@ A key-encapsulation mechanism (KEM) establishes a shared secret. A digital signa
 - [NIST FIPS 203 — ML-KEM](https://csrc.nist.gov/pubs/fips/203/final) — The final standard (August 13, 2024) defines ML-KEM-512, ML-KEM-768 and ML-KEM-1024 for key establishment.
 - [NIST FIPS 204 — ML-DSA](https://csrc.nist.gov/pubs/fips/204/final) — The final standard (August 13, 2024) defines a module-lattice digital signature algorithm.
 - [NIST FIPS 205 — SLH-DSA](https://csrc.nist.gov/pubs/fips/205/final) — The final standard (August 13, 2024) defines a stateless hash-based digital signature algorithm.
-- [NIST SP 800-208](https://csrc.nist.gov/pubs/sp/800/208/final) — Final recommendation for stateful LMS and XMSS families, where signing state must be managed across backups and recovery.
+- [NIST SP 800-208](https://csrc.nist.gov/pubs/sp/800/208/final) — Final recommendation for stateful LMS and XMSS profiles. NIST requires key and signature generation in hardware cryptographic modules that do not export secret keying material; state must prevent one-time key reuse.
 - [NIST SP 800-227](https://csrc.nist.gov/pubs/sp/800/227/final) — Final guidance from September 2025 on using KEMs in cryptographic applications.
 
 Before writing tests, review the errata on the FIPS 203 and 204 publication pages and record the version you used.
