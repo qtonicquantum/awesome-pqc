@@ -184,7 +184,7 @@ Check the exact version, provider and protocol integration in your build. A libr
 
 ### Libraries and providers
 
-- [AWS s2n-tls](https://github.com/aws/s2n-tls) — A C implementation of TLS whose security policies control protocol and algorithm choices.
+- [AWS s2n-tls](https://github.com/aws/s2n-tls) — A C TLS implementation. Its [PQ support guide](https://aws.github.io/s2n-tls/usage-guide/ch16-post-quantum.html) describes hybrid and pure ML-KEM key exchange and ML-DSA authentication for TLS 1.3. PQ algorithms require an AWS-LC build and a supporting security policy; ML-DSA also requires a configured certificate. Check the exact release and configuration.
 - [BoringSSL](https://boringssl.googlesource.com/boringssl/) — Google's TLS implementation is useful for studying deployments, though the project offers no stable API or ABI for external users.
 - [Bouncy Castle](https://www.bouncycastle.org/) — Java and C# libraries with separate release lines and documentation for post-quantum algorithms.
 - [CIRCL](https://github.com/cloudflare/circl) — Cloudflare's Go library provides cryptographic primitives for comparing implementations and testing integrations.
