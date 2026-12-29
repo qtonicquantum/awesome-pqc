@@ -4,7 +4,7 @@
 
 # Post-Quantum Cryptography Resources
 
-[Qtonic Quantum Corp](https://qtonicquantum.com) and contributors curate this guide to **post-quantum cryptography (PQC) migration** for security teams, architects and technology buyers. Reviewed December 29, 2026.
+[Qtonic Quantum Corp](https://qtonicquantum.com) and contributors curate this guide to **post-quantum cryptography (PQC) migration** for security teams, architects and technology buyers. Updated December 29, 2026.
 
 [PQC](https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography) uses algorithms designed to withstand attacks from both classical and quantum computers. For migration, separate two jobs. **Key establishment** lets two peers agree on a secret for encrypting a session. **Digital signatures** let verifiers check the origin and integrity of software, certificates and messages. One can change while the other stays classical.
 
