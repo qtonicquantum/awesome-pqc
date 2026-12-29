@@ -278,7 +278,7 @@ Pair `prompt.json` with `expectedResults.json` from the same directory and commi
 - [NIST crypto agility guidance](https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final) — CSWP 39, updated June 29, 2026, covers how to plan for changes to algorithms and their implementations.
 - [NIST NCCoE migration project](https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc) — Ongoing work covers discovery, prioritization, interoperability and benchmarking, with draft publications labeled by stage.
 - [NSA CNSA 2.0 timeline](https://www.nsa.gov/Resources/CNSA-Suite/) — This planning schedule applies to the Commercial Solutions for Classified program and is subject to change.
-- [UK NCSC TLS guidance](https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance) — The October 15, 2026 update explains where hybrid TLS fits into migration priorities.
+- [UK NCSC TLS guidance](https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance) — The October 15, 2026 update recommends hybrid and pure post-quantum cipher choices for TLS 1.3 and ties migration to high-priority activities by 2031.
 
 ## Quantum Threat Timeline
 
